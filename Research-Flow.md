@@ -24,7 +24,11 @@ $ git push origin feature/<ISSUE_NUMBER>
 3. Check
 4. Merge to develop
 5. Delete Branch
-6. Pull latest develop branch
+6. 
+```
+$ git checkout develop
+$ git pull origin develop
+```
 
 ## Etc
 - commit|pull request comment に `close #ISSUE_NUMBER`を使うと楽。mergeされたときに自動でIssueをcloseしてくれる。
